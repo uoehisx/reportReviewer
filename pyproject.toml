@@ -1,0 +1,13 @@
+[project]
+name = "aiagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "google-generativeai>=0.8.5",
+    "httpx>=0.28.1",
+    "pypdf>=6.4.2",
+    "requests>=2.32.5",
+]
